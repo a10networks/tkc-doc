@@ -13,11 +13,11 @@ After adding the tkc-doc repo, You can use following command to see the list of 
 helm search repo 
 ```
 
-To downlaod the helm chart locally, use the following command 
+To download the helm chart locally, use the following command 
 ```
 helm pull <repository name>/<chart name>
 ```
-To get repository name and chart name, tou cam use helm search repo command
+To get repository name and chart name, you can use helm search repo command
 
 ## Helm Charts
 
