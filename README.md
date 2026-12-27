@@ -27,7 +27,7 @@ The Ingress Resource file also specifies the service within the Kubernetes clust
 
 This greatly simplifies and automates the process of configuring the Thunder ADC as new services are deployed within the K8s cluster. It also reduces the learning curve for DevOps engineers as they can specify SLB configuration parameters using Ingress Resource file, instead of spending time learning the configuration commands for the Thunder ADC.
 
-For sending traffic to the Pods, the A10 solution support two major modes of operation:
+For sending traffic to the Pods, the A10 solution supports two major modes of operation:
 
 ### Load balancing at node level: 
 In this mode, the Thunder ADC sends traffic to the NodePort allocated on each node for the application. Upon reaching the node, the traffic will then be internally load balanced by the K8s cluster and sent to the Pods. In this method, the load balancing works at node level and not at the Pod level. This means that if one node has 10 Pods, and another has 20 Pods, traffic will still be distributed equally between the two nodes (assuming round-robin load balancing), leading to unequal distribution of traffic at the Pod level.
@@ -65,11 +65,11 @@ Using HELM charts or Terraform Scripts,  DevOps or NetOps team can completely au
 
 ### Supportability for Kubernetes and OpenShift clusters  
 
-TKC with Thunder ADC is supported for Kubernetes on-prem or Kubernetes on Cloud for Azure AKS, AWS EKS and Oracle CE. TKC with Thunder ADC is also supported for Openshift on-prem with advanced routing capabilities. 
+TKC with Thunder ADC is supported for Kubernetes on-prem or Kubernetes on Cloud for Azure AKS, AWS EKS and Oracle CE. TKC with Thunder ADC is also supported for OpenShift on-prem with advanced routing capabilities. 
 
 ### Service of type LoadBalancer with IPAM for on-prem Kubernetes Cluster (Future versions of TKC) 
 
-For Kubernetes hosted in on-premise bare metal Kubernetes clusters, the service of type LoadBalancer could be highly efficient for DevOps and NetOps teams to host their apps and direct the external load balancer Thunder to recieve traffic to the VIP that’s auto allocated via the IPAM. This function can be used for TCP, UDP and HTTP(s) traffic. With this you are guaranteed consistent cloud load balancing architecture with Thunder ADC and TKC for your on-premise Kubernetes clusters.  
+For Kubernetes hosted in on-premise bare metal Kubernetes clusters, the service of type LoadBalancer could be highly efficient for DevOps and NetOps teams to host their apps and direct the external load balancer Thunder to receive traffic to the VIP that’s auto allocated via the IPAM. This function can be used for TCP, UDP and HTTP(s) traffic. With this you are guaranteed consistent cloud load balancing architecture with Thunder ADC and TKC for your on-premise Kubernetes clusters.  
 
 
 

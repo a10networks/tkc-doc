@@ -52,7 +52,7 @@ spec:
                         description: Any source host,mutual exclusive with network
                       network:
                         type: string
-                        description: IP address or netwrok in cidr notation,mutual exclusive with any
+                        description: IP address or network in cidr notation,mutual exclusive with any
               required:
                   - id
             status:
